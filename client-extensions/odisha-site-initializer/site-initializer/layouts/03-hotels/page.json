@@ -1,0 +1,11 @@
+{
+	"friendlyURL": "/hotels",
+	"hidden": false,
+	"name": "Hotels",
+	"name_i18n": {
+		"en_US": "Hotels"
+	},
+	"private": false,
+	"system": false,
+	"type": "Content"
+}

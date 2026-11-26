@@ -1,0 +1,11 @@
+{
+	"friendlyURL": "/tours",
+	"hidden": false,
+	"name": "Tours",
+	"name_i18n": {
+		"en_US": "Tours"
+	},
+	"private": false,
+	"system": false,
+	"type": "Content"
+}

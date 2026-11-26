@@ -1,0 +1,18 @@
+odisha-site-initializer:
+    name: Odisha Site Initializer
+    oAuthApplicationHeadlessServer: odisha-site-oauth
+    siteExternalReferenceCode: odisha
+    siteName: Odisha
+    type: siteInitializer
+
+odisha-site-oauth:
+    .serviceAddress: localhost:8080
+    .serviceScheme: http
+    name: Odisha Site OAuth
+    scopes:
+        - Liferay.Headless.Admin.Site.everything
+        - Liferay.Headless.Admin.Content.everything
+        - Liferay.Object.Admin.REST.everything
+        - Liferay.Headless.Object.everything
+        - Liferay.Headless.Admin.User.everything
+    type: oAuthApplicationHeadlessServer

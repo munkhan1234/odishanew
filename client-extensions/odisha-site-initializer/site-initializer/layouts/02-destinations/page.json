@@ -1,0 +1,11 @@
+{
+	"friendlyURL": "/destinations",
+	"hidden": false,
+	"name": "Destinations",
+	"name_i18n": {
+		"en_US": "Destinations"
+	},
+	"private": false,
+	"system": false,
+	"type": "Content"
+}
